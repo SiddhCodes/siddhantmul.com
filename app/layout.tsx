@@ -64,13 +64,22 @@ export const viewport: Viewport = {
   ],
 };
 
+const themeInitScript = `try{var t=localStorage.getItem("theme");if(t==="dark"||t==="light"){document.documentElement.dataset.theme=t;}}catch(e){}`;
+
 export default function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${archivo.variable} ${manrope.variable}`}>
+    <html
+      lang="en"
+      className={`${archivo.variable} ${manrope.variable}`}
+      suppressHydrationWarning
+    >
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
+      </head>
       <body>
         <a href="#main-content" className="skip-link">
           Skip to content

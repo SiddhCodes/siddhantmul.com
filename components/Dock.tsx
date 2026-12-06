@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { FolderGit2, Layers, Mail, Trophy, UserRound } from "lucide-react";
+import { ThemeToggle } from "./ThemeToggle";
 
 const DOCK_ITEMS = [
   { id: "about", label: "About", href: "/#about", icon: UserRound },
@@ -89,6 +90,8 @@ export function Dock() {
           </Link>
         );
       })}
+      <span className="dock-divider" aria-hidden="true" />
+      <ThemeToggle />
     </nav>
   );
 }

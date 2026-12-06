@@ -13,8 +13,19 @@
   --font-body: var(--font-manrope), "Manrope", system-ui, sans-serif;
 }
 
+:root[data-theme="dark"] {
+  --bg: #0b0b0b;
+  --fg: #f2f2f2;
+  --muted: #8a8a8a;
+  --line: #232323;
+  --card: #121212;
+  --card-glass: rgba(18, 18, 18, 0.85);
+  --card-hover: #383838;
+  --chip-bg: #1c1c1c;
+}
+
 @media (prefers-color-scheme: dark) {
-  :root {
+  :root:not([data-theme="light"]) {
     --bg: #0b0b0b;
     --fg: #f2f2f2;
     --muted: #8a8a8a;
@@ -731,8 +742,12 @@ section[id] {
   transform: translateX(-50%) translateY(0);
 }
 
+:root[data-theme="dark"] .personal-invert {
+  filter: invert(1);
+}
+
 @media (prefers-color-scheme: dark) {
-  .personal-invert {
+  :root:not([data-theme="light"]) .personal-invert {
     filter: invert(1);
   }
 }
@@ -873,10 +888,28 @@ section[id] {
   max-width: calc(100vw - 24px);
 }
 
+:root[data-theme="dark"] .dock-nav {
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.45);
+}
+
 @media (prefers-color-scheme: dark) {
-  .dock-nav {
+  :root:not([data-theme="light"]) .dock-nav {
     box-shadow: 0 4px 24px rgba(0, 0, 0, 0.45);
   }
+}
+
+.dock-divider {
+  width: 1px;
+  height: 18px;
+  background-color: var(--line);
+  margin: 0 2px;
+  flex-shrink: 0;
+}
+
+.dock-theme-btn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
 }
 
 .dock-item {
