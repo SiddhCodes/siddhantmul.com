@@ -1,0 +1,7 @@
+<svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none">
+  <title>WebSockets</title>
+  <path d="M7 8L3 12L7 16" stroke="#0EA5E9" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M17 8L21 12L17 16" stroke="#0EA5E9" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M4 12H20" stroke="#0EA5E9" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M9.5 6.5L14.5 17.5" stroke="#0EA5E9" stroke-width="2" stroke-linecap="round" opacity="0.55"/>
+</svg>
